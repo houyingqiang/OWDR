@@ -35,7 +35,7 @@ The **Open-World Defect Recognizer (OWDR)** addresses this problem with three mo
 |---|---|
 | **FFOR** <br> False-Alarm Filtering for Open-Set Recognition | Removes false alarms by statistics of the anomaly map before the remaining regions are compared with the known classes |
 | **ECAS** (core) <br> Explore-and-Complete Active Sampling | Searches for new classes and then seeks the missing examples of those already found |
-| **RFCE** <br> Retraining-Free Category Enrollment | Adds the completed classes by refitting a lightweight filter and classifier while the network stays fixed |
+| **RFCE** <br> Retraining-Free Category Enrollment | Adds the completed classes by refitting a lightweight filter and classifier with the backbone frozen |
 
 ## 🏭 Benchmark
 
